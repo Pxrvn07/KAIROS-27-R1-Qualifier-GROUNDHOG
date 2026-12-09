@@ -5,7 +5,7 @@
 Built for **KAIROS 2027** by Team **Rapid Turtles**, Sathyabama Institute of Science and Technology, Chennai.
 
 🎨 **Figma (screens, workflow, architecture):** https://www.figma.com/design/2GSlLIYbCJdU4quMy5u8S5  
-📊 **Pitch deck:** [docs/GROUNDHOG-Round0-Pitch.pptx](docs/GROUNDHOG-Round0-Pitch.pptx)
+📊 **Pitch deck:** https://docs.google.com/presentation/d/1k26RV68-uK1IB6IAAdXPpJtDkkDW4jph/edit?slide=id.p1#slide=id.p1
 
 ---
 
