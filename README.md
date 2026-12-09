@@ -4,7 +4,8 @@
 
 Built for **KAIROS 2027** by Team **Rapid Turtles**, Sathyabama Institute of Science and Technology, Chennai.
 
-🎨 **Figma (screens, workflow, architecture):** https://www.figma.com/design/2GSlLIYbCJdU4quMy5u8S5
+🎨 **Figma (screens, workflow, architecture):** https://www.figma.com/design/2GSlLIYbCJdU4quMy5u8S5  
+📊 **Pitch deck:** [docs/GROUNDHOG-Round0-Pitch.pptx](docs/GROUNDHOG-Round0-Pitch.pptx)
 
 ---
 
@@ -20,6 +21,16 @@ These bugs happen rarely and can't be reproduced, so normal tests miss them.
 2. **Find the failing day:** every run has a number (a "seed"), so a failure can be replayed exactly.
 3. **Shrink it:** cuts a long failure down to the few steps that cause it.
 4. **Verify the fix:** replays the same day after your fix. It should now pass.
+
+## Architecture
+
+![GROUNDHOG AWS architecture](docs/architecture.png)
+
+1. The developer starts a test sweep from the GROUNDHOG CLI.
+2. API Gateway + Cognito pass it to the sweep orchestrator (Lambda).
+3. Many Lambda workers each run one fake-AWS test day.
+4. Failures go to S3 and results to DynamoDB. The shrinker cuts failures short, and Bedrock explains them (optional).
+5. A canary checks the fake against real AWS. CloudWatch collects logs and alarms.
 
 ## How to run
 
@@ -41,3 +52,5 @@ Python · AWS Lambda · SQS · DynamoDB · S3 · CloudWatch · Amazon Bedrock (o
 | Name | Role |
 |---|---|
 | Praveen Kumar M ([@pxrvn07](https://github.com/pxrvn07)) | Team lead |
+| [Name] | [Role] |
+| [Name] | [Role] |
