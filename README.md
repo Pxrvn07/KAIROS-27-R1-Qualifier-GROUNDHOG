@@ -41,5 +41,3 @@ Python · AWS Lambda · SQS · DynamoDB · S3 · CloudWatch · Amazon Bedrock (o
 | Name | Role |
 |---|---|
 | Praveen Kumar M ([@pxrvn07](https://github.com/pxrvn07)) | Team lead |
-| [Name] | [Role] |
-| [Name] | [Role] |
